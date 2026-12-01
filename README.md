@@ -1,7 +1,7 @@
 # GI-GameNotice
 
 ## Recent Announcements
-[「輝く星々の漫遊・随想」に参加して多彩なサプライズボックスの通貨「煌めく結晶」を獲得しよう](log/21992.md)
+[HoYoLAB-「ログインボーナス」機能について](log/22065.md)
 <end>
 
 ## Usage
