@@ -1,7 +1,7 @@
 # GI-GameNotice
 
 ## Recent Announcements
-[「ワクワクあったか冬めぐり」任務をクリアして冬の限定報酬を開放](log/22052.md)
+[イベント「風の歌と花の名」：限定武器「両手剣・炎烈獅牙」を獲得可能](log/22045.md)
 <end>
 
 ## Usage
