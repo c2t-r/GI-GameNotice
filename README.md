@@ -1,7 +1,7 @@
 # GI-GameNotice
 
 ## Recent Announcements
-[イベント「風の歌と花の名」：限定武器「両手剣・炎烈獅牙」を獲得可能](log/22045.md)
+[【原神】オリジナルゲームサウンドトラックEP『雪降る刻 And the Snow Falls』正式リリース](log/22096.md)
 <end>
 
 ## Usage
